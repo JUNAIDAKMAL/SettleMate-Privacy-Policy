@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy — SettleMate: Personal Debt & Credit Ledger</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-color: #090C10;
+            --card-bg: #11161D;
+            --card-border: rgba(0, 179, 134, 0.22);
+            --mint-primary: #00B386;
+            --mint-light: #A7F3D0;
+            --mint-gradient: linear-gradient(135deg, #34D399 0%, #00B386 55%, #059669 100%);
+            --text-primary: #EAEFF5;
+            --text-secondary: #94A3B8;
+            --accent-glow: rgba(0, 179, 134, 0.14);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-primary);
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            line-height: 1.7;
+            -webkit-font-smoothing: antialiased;
+            padding: 0;
+            margin: 0;
+        }
+
+        header {
+            border-bottom: 1px solid var(--card-border);
+            background: rgba(9, 12, 16, 0.86);
+            backdrop-filter: blur(16px);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            padding: 20px 0;
+        }
+
+        .header-content {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 24px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .brand-title {
+            font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+            font-size: 22px;
+            font-weight: 800;
+            letter-spacing: 2px;
+            background: var(--mint-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-decoration: none;
+        }
+
+        .brand-subtitle {
+            font-size: 11px;
+            text-transform: uppercase;
+            letter-spacing: 1.8px;
+            color: var(--text-secondary);
+        }
+
+        .container {
+            max-width: 860px;
+            margin: 40px auto 80px;
+            padding: 0 24px;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 40px 0 50px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+            margin-bottom: 40px;
+        }
+
+        .hero h1 {
+            font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+            font-size: 38px;
+            font-weight: 800;
+            letter-spacing: 0.5px;
+            margin-bottom: 14px;
+            background: var(--mint-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hero p {
+            color: var(--text-secondary);
+            font-size: 14px;
+            letter-spacing: 0.6px;
+        }
+
+        .badge {
+            display: inline-block;
+            padding: 4px 14px;
+            border-radius: 20px;
+            border: 1px solid var(--mint-primary);
+            background: rgba(0, 179, 134, 0.1);
+            color: var(--mint-light);
+            font-size: 11px;
+            font-weight: 600;
+            letter-spacing: 1.4px;
+            margin-bottom: 18px;
+            text-transform: uppercase;
+        }
+
+        header .badge {
+            margin-bottom: 0;
+        }
+
+        .section-card {
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
+            border-radius: 16px;
+            padding: 32px;
+            margin-bottom: 28px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+        }
+
+        h2 {
+            font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+            font-size: 20px;
+            color: var(--mint-light);
+            letter-spacing: 0.4px;
+            margin-bottom: 16px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        h2::before {
+            content: "◆";
+            color: var(--mint-primary);
+            font-size: 14px;
+        }
+
+        h3 {
+            font-size: 15px;
+            font-weight: 600;
+            color: #FFFFFF;
+            margin: 20px 0 8px;
+            letter-spacing: 0.3px;
+        }
+
+        p {
+            color: var(--text-primary);
+            font-size: 14.5px;
+            margin-bottom: 14px;
+            font-weight: 400;
+        }
+
+        ul {
+            list-style: none;
+            padding-left: 0;
+            margin-bottom: 14px;
+        }
+
+        li {
+            position: relative;
+            padding-left: 22px;
+            margin-bottom: 8px;
+            color: var(--text-secondary);
+            font-size: 14px;
+        }
+
+        li::before {
+            content: "•";
+            position: absolute;
+            left: 6px;
+            color: var(--mint-primary);
+            font-size: 16px;
+        }
+
+        li strong {
+            color: var(--text-primary);
+        }
+
+        .highlight-box {
+            background: rgba(0, 179, 134, 0.08);
+            border-left: 3px solid var(--mint-primary);
+            padding: 16px 20px;
+            border-radius: 0 10px 10px 0;
+            margin: 18px 0;
+        }
+
+        .highlight-box p {
+            margin-bottom: 0;
+            font-size: 13.5px;
+            color: var(--mint-light);
+        }
+
+        a {
+            color: var(--mint-primary);
+            text-decoration: none;
+            transition: opacity 0.2s;
+        }
+
+        a:hover {
+            opacity: 0.85;
+            text-decoration: underline;
+        }
+
+        footer {
+            border-top: 1px solid rgba(255, 255, 255, 0.08);
+            text-align: center;
+            padding: 40px 24px;
+            color: var(--text-secondary);
+            font-size: 13px;
+        }
+
+        @media (max-width: 600px) {
+            .hero h1 { font-size: 28px; }
+            .section-card { padding: 22px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="header-content">
+            <div>
+                <a href="#" class="brand-title">SETTLEMATE</a>
+                <div class="brand-subtitle">Personal Debt &amp; Credit Ledger</div>
+            </div>
+            <div class="badge">Privacy Policy</div>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="hero">
+            <div class="badge">Privacy-First Architecture</div>
+            <h1>Privacy Policy</h1>
+            <p>Effective Date: December 8, 2026 &bull; iOS Application</p>
+        </div>
+
+        <div class="section-card">
+            <h2>1. Our Commitment to Privacy</h2>
+            <p><strong>SettleMate</strong> ("SettleMate", "we", "our", or "us") is engineered from the ground up as a private, on-device personal debt and credit ledger. Your financial relationships and balances belong exclusively to you.</p>
+            <div class="highlight-box">
+                <p><strong>Zero Tracking &amp; Zero Servers:</strong> We do NOT operate external servers to store your ledger, do NOT sell or share personal data, and do NOT include third-party analytics, advertising SDKs, or cross-app tracking (IDFA).</p>
+            </div>
+        </div>
+
+        <div class="section-card">
+            <h2>2. Information Stored &amp; Processed</h2>
+            <p>All ledger records and preferences you create inside SettleMate are stored locally on your iOS device using Apple's <strong>SwiftData</strong> framework and standard iOS device storage.</p>
+
+            <h3>A. Ledger &amp; Payment Card Data You Enter</h3>
+            <ul>
+                <li><strong>Contacts &amp; Ledger Entries:</strong> Names, optional phone numbers or emails, notes, transactions (lent/borrowed amounts, categories, dates, and due dates), and partial repayments.</li>
+                <li><strong>Personal Payment Card:</strong> Your display name, bank/UPI/IBAN provider details, account identifier, and QR payload stored locally so you can generate and share payment cards or PDF statements on demand.</li>
+                <li><strong>App Preferences:</strong> Your Face ID/biometric lock preference and selected display currency stored locally in <code>UserDefaults</code>.</li>
+            </ul>
+
+            <h3>B. Permissions &amp; Apple Frameworks</h3>
+            <ul>
+                <li><strong>Face ID / Touch ID (LocalAuthentication):</strong> Used solely on-device to lock and unlock the app. Biometric verification happens exclusively in Apple's Secure Enclave; biometric data is never accessible to SettleMate.</li>
+                <li><strong>Contacts Access (ContactsUI):</strong> Used only when you explicitly choose to import a person via the system contact picker. Only the contact fields you select are copied into your local ledger; your address book is never read in the background, uploaded, or shared.</li>
+                <li><strong>Sign in with Apple (AuthenticationServices):</strong> Optional sign-in used solely to retrieve your name and email locally to personalize your personal payment card.</li>
+            </ul>
+
+            <h3>C. On-Device Storage &amp; iCloud Sync (Coming Soon)</h3>
+            <ul>
+                <li><strong>Current Storage:</strong> All financial records are currently stored privately on your device only.</li>
+                <li><strong>Future iCloud Sync:</strong> Private iCloud sync via Apple CloudKit is planned for an upcoming update. When introduced, synced data will reside exclusively in your private Apple iCloud container, encrypted by Apple and inaccessible to us.</li>
+            </ul>
+        </div>
+
+        <div class="section-card">
+            <h2>3. How Your Information Is Used</h2>
+            <ul>
+                <li><strong>Ledger &amp; Analytics:</strong> Calculating net balances, repayment progress, and visual charts entirely on-device.</li>
+                <li><strong>PDF Statements &amp; Sharing:</strong> Generating account statements and payment QR cards locally when you tap Share or Export via the standard iOS Share Sheet.</li>
+                <li><strong>App Security:</strong> Protecting access to your financial ledger when biometric lock is enabled.</li>
+            </ul>
+        </div>
+
+        <div class="section-card">
+            <h2>4. Third-Party Services &amp; Tracking</h2>
+            <p>SettleMate contains <strong>no third-party analytics</strong>, <strong>no advertising SDKs</strong>, and <strong>no data broker integrations</strong>. Any optional system capabilities (such as Sign in with Apple or iOS Share Sheet targets you select) are governed by <a href="https://www.apple.com/legal/privacy/" target="_blank">Apple's Privacy Policy</a> and the respective apps you choose to share with.</p>
+        </div>
+
+        <div class="section-card">
+            <h2>5. Data Security, Retention &amp; Deletion</h2>
+            <p>Because SettleMate stores your financial records locally on your device, your data benefits from iOS hardware encryption and optional Face ID / Touch ID protection.</p>
+            <div class="highlight-box">
+                <p><strong>Full Control &amp; Instant Deletion:</strong> You can delete any individual transaction, repayment, or contact at any time, tap <strong>Erase All Data</strong> under <em>Settings &rarr; Data Management</em> to permanently remove all ledger records from your device, sign out of Apple ID in Settings, or uninstall the app to remove all local data.</p>
+            </div>
+        </div>
+
+        <div class="section-card">
+            <h2>6. Contact &amp; Developer Information</h2>
+            <p>If you have any questions, concerns, or requests regarding this Privacy Policy or SettleMate:</p>
+            <ul>
+                <li><strong>Developer:</strong> Junaid Akmal</li>
+                <li><strong>Support Email:</strong> <a href="mailto:jonaid.akmal1@gmail.com">jonaid.akmal1@gmail.com</a></li>
+                <li><strong>Privacy Policy Repository:</strong> <a href="https://github.com/JUNAIDAKMAL/SettleMate-Privacy-Policy" target="_blank">https://github.com/JUNAIDAKMAL/SettleMate-Privacy-Policy</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 SettleMate. Developed by Junaid Akmal. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
