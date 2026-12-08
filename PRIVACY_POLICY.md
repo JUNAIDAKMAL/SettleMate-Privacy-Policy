@@ -67,5 +67,4 @@ We may update this Privacy Policy from time to time (for example, when private i
 If you have any questions, concerns, or privacy requests regarding SettleMate, please contact:
 
 * **Developer:** Junaid Akmal
-* **Email:** jonaid.akmal1@gmail.com
-* **Privacy Policy Repository:** [https://github.com/JUNAIDAKMAL/SettleMate-Privacy-Policy](https://github.com/JUNAIDAKMAL/SettleMate-Privacy-Policy)
+* **Email:** junaid.akmalios@gmail.com
